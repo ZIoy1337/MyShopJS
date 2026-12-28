@@ -83,3 +83,30 @@ footer {
   background: #1d2b3a;
   color: #ffffff;
 }
+
+.admin {
+  padding: 40px 5%;
+}
+
+.admin form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.admin input {
+  padding: 12px;
+  border: 1px solid #5c6773;
+  font-family: inherit;
+}
+
+.admin button {
+  margin-top: 0;
+}
+
+.admin ol {
+  padding-left: 24px;
+  line-height: 2;
+}
