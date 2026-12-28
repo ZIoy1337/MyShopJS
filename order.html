@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ТЕПЛО — оформлення замовлення</title>
+  <link rel="stylesheet" href="order.css">
+</head>
+<body>
+  <form id="order-form" novalidate>
+    <h1>Оформлення замовлення</h1>
+
+    <label>Товар
+      <select name="product">
+        <option value="1200">Худі базове — 1200 грн</option>
+        <option value="3400">Куртка зимова — 3400 грн</option>
+        <option value="450">Шапка в’язана — 450 грн</option>
+        <option value="1650">Светр вовняний — 1650 грн</option>
+      </select>
+    </label>
+    <label>Кількість
+      <input type="number" name="quantity" value="1" min="1" max="10">
+      <small></small>
+    </label>
+    <label>Ім’я та прізвище
+      <input type="text" name="fullname" autocomplete="name">
+      <small></small>
+    </label>
+    <label>Телефон
+      <input type="tel" name="phone" placeholder="+380XXXXXXXXX">
+      <small></small>
+    </label>
+    <label>Email
+      <input type="email" name="email">
+      <small></small>
+    </label>
+    <label>Місто та відділення пошти
+      <input type="text" name="address">
+      <small></small>
+    </label>
+    <label>Оплата
+      <select name="payment">
+        <option>Карткою онлайн</option>
+        <option>При отриманні</option>
+      </select>
+    </label>
+
+    <p class="total">Разом: <span id="total"></span> грн</p>
+    <button type="submit">Замовити</button>
+  </form>
+  <script src="order.js"></script>
+</body>
+</html>
