@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, sans-serif;
+  color: #1d2b3a;
+  background: #ffffff;
+}
+
+header, footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 5%;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #b3362c;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.hero {
+  padding: 90px 5%;
+  background: #dce8f0;
+}
+
+h1 {
+  font-size: 42px;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  margin-bottom: 28px;
+}
+
+h2 {
+  margin: 48px 5% 24px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  padding: 0 5% 60px;
+}
+
+.photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  aspect-ratio: 3 / 4;
+  background: #eef1f4;
+  color: #5c6773;
+}
+
+h3 {
+  font-size: 16px;
+  margin: 12px 0 6px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 12px 22px;
+  border: none;
+  background: #b3362c;
+  color: #ffffff;
+  font-family: inherit;
+}
+
+footer {
+  background: #1d2b3a;
+  color: #ffffff;
+}
